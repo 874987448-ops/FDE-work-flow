@@ -14,17 +14,17 @@
 
 ## 安装
 
-发布到 GitHub 后，可直接要求 Codex：
+可直接要求 Codex：
 
 ```text
-请从 https://github.com/<owner>/fde-ai-product-research-skill 安装这个 Skill。
+请从 https://github.com/874987448-ops/FDE-work-flow/tree/main/skills/fde-ai-product-research-skill 安装这个 Skill。
 ```
 
 或手动安装：
 
 ```bash
-git clone https://github.com/<owner>/fde-ai-product-research-skill.git
-cp -R fde-ai-product-research-skill ~/.codex/skills/
+git clone https://github.com/874987448-ops/FDE-work-flow.git
+cp -R FDE-work-flow/skills/fde-ai-product-research-skill ~/.codex/skills/
 ```
 
 刷新或重启 Codex。团队使用建议固定版本标签，例如 `v0.1.0`。
