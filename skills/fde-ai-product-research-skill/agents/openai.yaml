@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE AI Product Research"
+  short_description: "从客户现场证据识别真实 AI 需求、机会点与 PMF 优先级"
+  default_prompt: "Use $fde-ai-product-research-skill to analyze this customer interview for real AI product needs and PMF opportunities."
