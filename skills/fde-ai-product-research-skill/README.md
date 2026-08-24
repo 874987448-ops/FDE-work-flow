@@ -7,6 +7,9 @@
 ## 核心能力
 
 - 分开记录客户事实、痛点、显性业务需求、明确 AI 需求、FDE 推导机会和 FDE Solution Pitch。
+- 严格区分客户与 FDE 角色，客户原声直接摘录逐字稿。
+- 将高净值会员等年度战略重点作为独立场景，不埋入普通需求。
+- 用「潜在 AI 需求分析」明确承载 FDE 推导，寻找值得验证的 AI 产品 PMF。
 - 防止把数据治理、报表、规则或自动化强行包装成 AI。
 - 优先发现需要判断、预测、解释、选择或隐性经验的 Decision Point。
 - 用统一 PMF 维度给出 P0 / P1 / P2。
@@ -27,7 +30,7 @@ git clone https://github.com/874987448-ops/FDE-work-flow.git
 cp -R FDE-work-flow/skills/fde-ai-product-research-skill ~/.codex/skills/
 ```
 
-刷新或重启 Codex。团队使用建议固定版本标签，例如 `v0.1.0`。
+刷新或重启 Codex。团队使用建议固定版本标签或提交。当前 Skill 版本为 `v1.1.0`。
 
 ## 使用
 
