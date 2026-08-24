@@ -50,10 +50,8 @@ Explain gates, unknowns, and promotion/stop criteria.
 | Priority | Riskiest assumption | Test | Evidence | Success/stop | Owner | Timing |
 |---|---|---|---|---|---|---|
 
-## 10. Cross-Merchant Pattern
-
-Confirmed; emerging; exceptions; disconfirming evidence; cases needed. With one merchant state: `No cross-merchant conclusion; single-case hypothesis only.`
-
-## 11. Skill Learning
+## 10. Skill Learning
 
 New heuristic; rule reinforced/challenged; new anti-pattern; proposed scoring/interview change; evidence required before updating the Skill.
+
+Do not add a cross-merchant judgment section unless the user explicitly requests cross-merchant research or comparison.
