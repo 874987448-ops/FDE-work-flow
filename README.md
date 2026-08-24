@@ -8,7 +8,7 @@
 
 | Skill | 作用 | 当前版本 |
 |---|---|---|
-| [FDE AI Product Research](skills/fde-ai-product-research-skill/) | 从客户现场和访谈证据中识别真实 AI 产品需求、AI Opportunity 与 PMF 优先级 | 0.1.0 |
+| [FDE AI Product Research](skills/fde-ai-product-research-skill/) | 从客户现场和访谈证据中识别真实 AI 产品需求、AI Opportunity 与 PMF 优先级 | 1.1.0 |
 
 ## 安装单个 Skill
 
