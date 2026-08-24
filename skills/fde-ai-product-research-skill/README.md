@@ -30,7 +30,7 @@ git clone https://github.com/874987448-ops/FDE-work-flow.git
 cp -R FDE-work-flow/skills/fde-ai-product-research-skill ~/.codex/skills/
 ```
 
-刷新或重启 Codex。团队使用建议固定版本标签或提交。当前 Skill 版本为 `v1.1.0`。
+刷新或重启 Codex。团队使用建议固定版本标签或提交。当前 Skill 版本为 `v1.1.1`。
 
 ## 使用
 
