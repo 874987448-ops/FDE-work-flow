@@ -1,6 +1,6 @@
 ---
 name: fde-ai-product-research-skill
-description: Analyze customer interviews, transcripts, field notes, and workflows specifically for FDE AI product discovery. Distinguish customer and FDE speakers, preserve customer quotes verbatim, separate facts, pains, explicit AI needs, FDE pitches, and inferred AI opportunities, and identify AI product PMF signals. Use for AI requirement research and AI PMF discovery, especially when high-value-member or other strategic scenarios need independent analysis; do not use for general business research or ordinary meeting summaries.
+description: Analyze customer interviews, transcripts, field notes, and workflows specifically for FDE AI product discovery. Distinguish customer and FDE speakers, preserve customer quotes verbatim, separate facts, pains, explicit AI needs, FDE pitches, and inferred AI opportunities, and identify AI product PMF signals. Use for AI requirement research and AI PMF discovery, especially when high-value-member or other strategic scenarios need independent analysis; do not use for general business research, ordinary meeting summaries, or unsolicited cross-merchant comparison.
 ---
 
 # FDE AI Product Research
@@ -50,8 +50,7 @@ When a transcript is available, quote the customer's exact words as the primary 
 5. Do not package a data problem as AI. Do not call deterministic automation AI. Recommend non-AI paths when sufficient.
 6. For each AI opportunity state user/workflow, Decision Point, pain/cost, AI mechanism, non-AI baseline, data/feedback, action enabled, oversight/failure risk, evidence/counterevidence, assumptions, and smallest test.
 7. Score with `references/pmf-scoring.md`; keep evidence strength separate from hypothetical upside. Assign P0/P1/P2.
-8. Compare merchants by recurring job, Decision Point, pain mechanism, data shape, and commitment—not similar feature wording. Never claim a Cross-Merchant Pattern from one merchant.
-9. If the customer identifies high-value members, VIP operations, or another scenario as an annual/strategic priority, analyze it as an independent priority scenario rather than burying it inside a general membership or operations item. Preserve its business goal, workflow, customer quotes, pain, direct AI request, inferred AI opportunity, PMF signal, and next validation step.
+8. If the customer identifies high-value members, VIP operations, or another scenario as an annual/strategic priority, analyze it as an independent priority scenario rather than burying it inside a general membership or operations item. Preserve its business goal, workflow, customer quotes, pain, direct AI request, inferred AI opportunity, PMF signal, and next validation step.
 
 ## Output rules
 
@@ -59,4 +58,4 @@ Follow `references/output-template.md`. Focus only on information useful for AI 
 
 Keep customer evidence, interpretation, and recommendation visibly separate. `客户直接 AI 诉求` is only present when the customer explicitly asks for AI, intelligent analysis, an Agent, an assistant, or automation with an AI meaning; otherwise write `未直接提出`. `潜在 AI 需求分析` is an FDE inference used to find AI product opportunities and PMF, never customer voice.
 
-Cite timestamps/source locations when supplied. Include non-AI alternatives, counterevidence, prioritized validation actions, Cross-Merchant Pattern status, and Skill Learning. Never place identifiable merchant cases or source materials in public outputs.
+Cite timestamps/source locations when supplied. Include non-AI alternatives, counterevidence, prioritized validation actions, and Skill Learning. Do not include a cross-merchant judgment or comparison module unless the user explicitly requests cross-merchant research. Never place identifiable merchant cases or source materials in public outputs.
